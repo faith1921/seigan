@@ -1,0 +1,282 @@
+{
+ "500": {
+  "size": 500,
+  "cold": {
+   "readyWall": 1061,
+   "fcp": 356,
+   "readyAt": 1027.2,
+   "firstScheduleAt": 1027.2,
+   "scheduleDays": 80,
+   "changes": 3,
+   "shifts": 0.021,
+   "shiftCount": 2,
+   "domNodes": 7430,
+   "marks": {
+    "module-start": 885,
+    "db-open": 895,
+    "snapshot-loaded": 907,
+    "statistics-computed": 933,
+    "schedule-rendered": 971,
+    "account-settled": 1005,
+    "revealed": 1005,
+    "statistics-render-start": 1069,
+    "statistics-ready": 1080
+   },
+   "slotSequence": [
+    "pending",
+    "login"
+   ],
+   "errors": []
+  },
+  "coldFrames": [
+   {
+    "t": 300.5,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 901.7,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 1027.2,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "warm": {
+   "readyWall": 892,
+   "fcp": 336,
+   "readyAt": 855.1,
+   "firstScheduleAt": 855.1,
+   "scheduleDays": 80,
+   "changes": 3,
+   "shifts": 0,
+   "shiftCount": 1,
+   "domNodes": 7430,
+   "slotSequence": [
+    "pending",
+    "login"
+   ],
+   "errors": []
+  },
+  "warmFrames": [
+   {
+    "t": 294,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 823.6,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 855.1,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ]
+ },
+ "5000": {
+  "size": 5000,
+  "cold": {
+   "readyWall": 1077,
+   "fcp": 324,
+   "readyAt": 928.9,
+   "firstScheduleAt": 928.9,
+   "scheduleDays": 80,
+   "changes": 3,
+   "shifts": 0,
+   "shiftCount": 1,
+   "domNodes": 3430,
+   "marks": {
+    "module-start": 739,
+    "db-open": 751,
+    "snapshot-loaded": 801,
+    "statistics-computed": 872,
+    "schedule-rendered": 905,
+    "account-settled": 922,
+    "revealed": 922,
+    "statistics-render-start": 1160,
+    "statistics-ready": 1176
+   },
+   "slotSequence": [
+    "pending",
+    "login"
+   ],
+   "errors": []
+  },
+  "coldFrames": [
+   {
+    "t": 273.4,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 753.7,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 928.9,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "warm": {
+   "readyWall": 1000,
+   "fcp": 336,
+   "readyAt": 952.9,
+   "firstScheduleAt": 952.9,
+   "scheduleDays": 80,
+   "changes": 3,
+   "shifts": 0,
+   "shiftCount": 1,
+   "domNodes": 3430,
+   "slotSequence": [
+    "pending",
+    "login"
+   ],
+   "errors": []
+  },
+  "warmFrames": [
+   {
+    "t": 290.4,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 767.3,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "pending",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 952.9,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ]
+ }
+}

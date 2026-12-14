@@ -1,0 +1,8 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    { "collectionGroup": "records", "fieldPath": "j", "indexes": [] },
+    { "collectionGroup": "records", "fieldPath": "e", "indexes": [] },
+    { "collectionGroup": "records", "fieldPath": "ns", "indexes": [] }
+  ]
+}

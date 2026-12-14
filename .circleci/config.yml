@@ -1,0 +1,221 @@
+# CircleCI verification for seigan48 main-based lottery hotfix. Only synthetic test fixtures; no production credentials.
+# This runs on CircleCI cloud Docker executors, not the trading VPS.
+version: 2.1
+
+executors:
+  node22:
+    docker:
+      # Keep in sync with the repository's pinned Node runtime (AGENTS.md).
+      # node:sqlite in 22.16 rejects numbered SQLite parameters (?1, ?2),
+      # which Cloudflare D1 supports and the regression suite exercises.
+      - image: cimg/node:22.23.3
+    resource_class: small
+  chrome22:
+    docker:
+      - image: cimg/node:22.23.3-browsers
+    resource_class: medium
+
+commands:
+  checkout_and_install:
+    steps:
+      - checkout
+      # Cache downloads, not node_modules: npm ci still verifies the lockfile and installs cleanly.
+      - restore_cache:
+          keys:
+            - seigan-npm-v1-{{ arch }}-{{ checksum "package-lock.json" }}
+            - seigan-npm-v1-{{ arch }}-
+      - run:
+          name: Install pinned npm dependencies from cache when available
+          command: npm ci --ignore-scripts --prefer-offline --no-audit --no-fund
+      - save_cache:
+          key: seigan-npm-v1-{{ arch }}-{{ checksum "package-lock.json" }}
+          paths:
+            - ~/.npm
+  install_chrome:
+    steps:
+      # The cimg *-browsers image has dependencies, not the Chrome binary.
+      # A pinned Chrome for Testing ZIP can be cached in HOME across independent jobs.
+      - restore_cache:
+          keys:
+            - seigan-chrome-linux64-141.0.7390.122-v1
+      - run:
+          name: Restore or install pinned Chrome for Testing 141
+          command: |
+            set -euo pipefail
+            version=141.0.7390.122
+            chrome_dir="$HOME/.cache/seigan-chrome/$version"
+            chrome="$chrome_dir/chrome-linux64/chrome"
+            if [ ! -x "$chrome" ]; then
+              echo "Chrome cache miss: downloading the pinned browser once."
+              mkdir -p "$chrome_dir"
+              curl --fail --location --retry 3 --silent --show-error \
+                "https://storage.googleapis.com/chrome-for-testing-public/$version/linux64/chrome-linux64.zip" \
+                -o /tmp/seigan-chrome-linux64.zip
+              unzip -q /tmp/seigan-chrome-linux64.zip -d "$chrome_dir"
+              rm -f /tmp/seigan-chrome-linux64.zip
+            else
+              echo "Chrome cache hit: no browser download."
+            fi
+            test -x "$chrome"
+            "$chrome" --version
+            echo "export CHROME_BIN=\"$chrome\"" >> "$BASH_ENV"
+      - save_cache:
+          key: seigan-chrome-linux64-141.0.7390.122-v1
+          paths:
+            - ~/.cache/seigan-chrome/141.0.7390.122
+  run_browser_suite:
+    parameters:
+      script:
+        type: string
+      label:
+        type: string
+    steps:
+      - run:
+          name: << parameters.label >>
+          command: |
+            set -euo pipefail
+            mkdir -p ci-artifacts/browser ci-test-results/browser
+            suite="<< parameters.script >>"
+            name="$(basename "$suite" .cjs)"
+            set +e
+            node "$suite" 2>&1 | tee "ci-artifacts/browser/$name.log"
+            status=${PIPESTATUS[0]}
+            set -e
+            CI_SUITE="$name" CI_SUITE_STATUS="$status" node -e '
+              const fs = require("node:fs");
+              const name = process.env.CI_SUITE;
+              const fail = process.env.CI_SUITE_STATUS !== "0";
+              const log = fs.readFileSync("ci-artifacts/browser/" + name + ".log", "utf8").slice(-8000);
+              const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+              const error = fail ? "<failure message=\"browser suite failed\">" + esc(log) + "</failure>" : "";
+              fs.writeFileSync("ci-test-results/browser/" + name + ".xml",
+                "<?xml version=\"1.0\" encoding=\"UTF-8\"?><testsuite name=\"" + esc(name) +
+                "\" tests=\"1\" failures=\"" + (fail ? 1 : 0) + "\"><testcase classname=\"browser\" name=\"" + esc(name) +
+                "\">" + error + "</testcase></testsuite>");
+            '
+            exit "$status"
+
+jobs:
+  unit:
+    executor: node22
+    steps:
+      - checkout_and_install
+      - run:
+          name: Application syntax
+          command: node --check app.js
+      - run:
+          name: Full Node regression
+          command: node --test tests/*.test.cjs
+
+  browser:
+    executor: chrome22
+    steps:
+      - checkout_and_install
+      - install_chrome
+      - run_browser_suite:
+          label: Chromium IndexedDB and backup
+          script: tests/browser-core.cjs
+      - run_browser_suite:
+          label: Chromium integrated smoke
+          script: tests/browser-smoke.cjs
+      - run_browser_suite:
+          label: Chromium UI regression
+          script: tests/browser-ui.cjs
+      - run_browser_suite:
+          label: Chromium mobile navigation drawer and desktop sidebar
+          script: tests/browser-nav.cjs
+      - run_browser_suite:
+          label: Chromium WithLIVE reconcile and transfer
+          script: tests/browser-reconcile.cjs
+      - run_browser_suite:
+          label: Chromium import and reconcile matrix
+          script: tests/browser-matrix.cjs
+      - run_browser_suite:
+          label: Chromium initial screen and cache
+          script: tests/browser-startup.cjs
+      - run_browser_suite:
+          label: Chromium Firebase account UI (mock only)
+          script: tests/browser-account.cjs
+      - run_browser_suite:
+          label: Chromium Web Push settings and notification click routing
+          script: tests/browser-push.cjs
+      - run_browser_suite:
+          label: Chromium notification history and admin schedule tools
+          script: tests/browser-notify-tools.cjs
+      - run_browser_suite:
+          label: Chromium Push API access boundary
+          script: tests/browser-access.cjs
+      - store_test_results:
+          path: ci-test-results/browser
+      - store_artifacts:
+          path: ci-artifacts/browser
+          destination: browser-suite-logs
+
+  browser_pull:
+    executor: chrome22
+    steps:
+      - checkout_and_install
+      - install_chrome
+      - run_browser_suite:
+          label: Chromium standalone PWA pull-to-refresh returns home
+          script: tests/browser-pull-refresh.cjs
+      - store_test_results:
+          path: ci-test-results/browser
+      - store_artifacts:
+          path: ci-artifacts/browser
+          destination: pwa-pull-acceptance-logs
+
+  firebase:
+    executor: node22
+    resource_class: medium
+    steps:
+      - checkout_and_install
+      - run:
+          name: Verify committed Firebase vendor bundle
+          command: node tools/build-vendor.mjs --check
+      # Firestore Emulator requires JDK 21. Fetch the official Temurin binary
+      # once per cache version instead of assuming CircleCI's default Java.
+      - restore_cache:
+          keys:
+            - seigan-temurin-jdk21-linux-x64-v1
+      - run:
+          name: Ensure Java 21 is available
+          command: |
+            set -euo pipefail
+            if [ ! -x "$HOME/.local/jdk21/bin/java" ]; then
+              mkdir -p "$HOME/.local/jdk21"
+              curl --fail --location --retry 3 --silent --show-error \
+                "https://api.adoptium.net/v3/binary/latest/21/ga/linux/x64/jdk/hotspot/normal/eclipse" \
+                -o /tmp/seigan-jdk21.tar.gz
+              tar -xzf /tmp/seigan-jdk21.tar.gz -C "$HOME/.local/jdk21" --strip-components=1
+            fi
+            "$HOME/.local/jdk21/bin/java" -version
+            echo 'export JAVA_HOME="$HOME/.local/jdk21"' >> "$BASH_ENV"
+            echo 'export PATH="$JAVA_HOME/bin:$PATH"' >> "$BASH_ENV"
+      - save_cache:
+          key: seigan-temurin-jdk21-linux-x64-v1
+          paths:
+            - ~/.local/jdk21
+      - run:
+          name: Firestore Security Rules and DR tests (local emulator only)
+          no_output_timeout: 15m
+          command: |
+            set -euo pipefail
+            java -version
+            suites="tests/rules/*.test.mjs"
+            if compgen -G "tests/dr/*.test.mjs" >/dev/null; then
+              suites="$suites tests/dr/*.test.mjs"
+            fi
+            npx --no-install firebase emulators:exec --only firestore --project demo-seigan48 \
+              "node --test --test-concurrency=1 $suites"
+
+workflows:
+  seigan-verification:
+    jobs:
+      - unit
+      - browser:
+          requires: [unit]
+      - browser_pull:
+          requires: [unit]
+      - firebase:
+          requires: [unit]

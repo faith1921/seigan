@@ -1,0 +1,4 @@
+[
+  { "member_id": 101, "member_name": "測試成員甲", "member_rank": 1, "team_name": "AKB48", "team_rank": 1 },
+  { "member_id": 102, "member_name": "測試成員乙", "member_rank": 2, "team_name": "AKB48", "team_rank": 2 }
+]

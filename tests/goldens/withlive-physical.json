@@ -1,0 +1,2216 @@
+[
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "佐藤綺星",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "山内瑞葵",
+    "part": 2,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "伊藤百花",
+    "part": 2,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "山内瑞葵",
+    "part": 3,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "川村結衣",
+    "part": 3,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "佐藤綺星",
+    "part": 4,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "山﨑空",
+    "part": 4,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "山内瑞葵",
+    "part": 5,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "佐藤綺星",
+    "part": 5,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "山口結愛",
+    "part": 6,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2025-12-13",
+    "memberName": "佐藤綺星",
+    "part": 6,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "千葉恵里",
+    "part": 1,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "佐藤綺星",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "山﨑空",
+    "part": 1,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "佐藤綺星",
+    "part": 2,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "伊藤百花",
+    "part": 2,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "髙橋彩音",
+    "part": 3,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "山内瑞葵",
+    "part": 3,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "秋山由奈",
+    "part": 4,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "佐藤綺星",
+    "part": 4,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "山内瑞葵",
+    "part": 5,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "佐藤綺星",
+    "part": 5,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "山内瑞葵",
+    "part": 6,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2025-12-14",
+    "memberName": "佐藤綺星",
+    "part": 6,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "photo",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "山内瑞葵",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "小栗有以",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "長友彩海",
+    "part": 1,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "佐藤綺星",
+    "part": 1,
+    "quantity": 6,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 6
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "千葉恵里",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "長友彩海",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "佐藤綺星",
+    "part": 2,
+    "quantity": 6,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 6
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-21",
+    "memberName": "山﨑空",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "八木愛月",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "秋山由奈",
+    "part": 1,
+    "quantity": 1,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "小栗有以",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "千葉恵里",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "山内瑞葵",
+    "part": 2,
+    "quantity": 8,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 8
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "長友彩海",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "佐藤綺星",
+    "part": 2,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "山﨑空",
+    "part": 2,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "秋山由奈",
+    "part": 3,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "小栗有以",
+    "part": 3,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "長友彩海",
+    "part": 3,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "森川優",
+    "part": 4,
+    "quantity": 8,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "佐藤綺星",
+    "part": 4,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "秋山由奈",
+    "part": 5,
+    "quantity": 4,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "山内瑞葵",
+    "part": 5,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "佐藤綺星",
+    "part": 5,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-20",
+    "memberName": "平田侑希",
+    "part": 5,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "千葉恵里",
+    "part": 1,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "小栗有以",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "佐藤綺星",
+    "part": 1,
+    "quantity": 6,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 6
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "橋本恵理子",
+    "part": 1,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "山﨑空",
+    "part": 1,
+    "quantity": 4,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "秋山由奈",
+    "part": 2,
+    "quantity": 7,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 7
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "千葉恵里",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "山内瑞葵",
+    "part": 2,
+    "quantity": 10,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 10
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "佐藤綺星",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "秋山由奈",
+    "part": 3,
+    "quantity": 4,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "千葉恵里",
+    "part": 3,
+    "quantity": 4,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "山内瑞葵",
+    "part": 3,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "長友彩海",
+    "part": 3,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "髙橋舞桜",
+    "part": 4,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "牧戸愛茉",
+    "part": 4,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "大賀彩姫",
+    "part": 4,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 0
+      },
+      {
+        "type": "未抽選",
+        "quantity": 3
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "橋本恵理子",
+    "part": 4,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "秋山由奈",
+    "part": 5,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "八木愛月",
+    "part": 5,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "千葉恵里",
+    "part": 5,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "山内瑞葵",
+    "part": 5,
+    "quantity": 8,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 8
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "長友彩海",
+    "part": 5,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "秋山由奈",
+    "part": 6,
+    "quantity": 9,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 9
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "千葉恵里",
+    "part": 6,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "山内瑞葵",
+    "part": 6,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-06-21",
+    "memberName": "長友彩海",
+    "part": 6,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "秋山由奈",
+    "part": 1,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "長友彩海",
+    "part": 1,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "佐藤綺星",
+    "part": 1,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "秋山由奈",
+    "part": 2,
+    "quantity": 6,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 6
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "渡邉葵心",
+    "part": 2,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "千葉恵里",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "長友彩海",
+    "part": 2,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "佐藤綺星",
+    "part": 2,
+    "quantity": 4,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "渡邉葵心",
+    "part": 3,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "平田侑希",
+    "part": 3,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "川村結衣",
+    "part": 3,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "秋山由奈",
+    "part": 4,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "坂川陽香",
+    "part": 4,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "長友彩海",
+    "part": 4,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "千葉恵里",
+    "part": 5,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "山内瑞葵",
+    "part": 5,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "小栗有以",
+    "part": 5,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "長友彩海",
+    "part": 5,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "佐藤綺星",
+    "part": 5,
+    "quantity": 4,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "秋山由奈",
+    "part": 6,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "渡邉葵心",
+    "part": 6,
+    "quantity": 3,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "千葉恵里",
+    "part": 6,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "山内瑞葵",
+    "part": 6,
+    "quantity": 5,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-09-13",
+    "memberName": "佐藤綺星",
+    "part": 6,
+    "quantity": 2,
+    "format": "physical",
+    "activityType": "handshake",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サイン会",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済み",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  }
+]

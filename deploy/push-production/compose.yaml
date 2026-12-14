@@ -1,0 +1,105 @@
+name: seigan48-notify-production
+
+services:
+  push-api:
+    build:
+      context: ../..
+      dockerfile: deploy/push-production/Dockerfile
+    image: seigan48-notify-production-api:${PUSH_IMAGE_TAG:-prepared}
+    container_name: seigan48-notify-production-api
+    init: true
+    restart: unless-stopped
+    user: node
+    group_add:
+      - "0"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 64
+    cpus: 0.50
+    mem_limit: 256m
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=16m
+    environment:
+      NODE_ENV: production
+      PUSH_ENV: production
+      PUSH_PRODUCTION_ENABLED: ${PUSH_PRODUCTION_ENABLED:-no}
+      PUSH_PRODUCTION_ORIGIN: ${PUSH_PRODUCTION_ORIGIN:-}
+      PUSH_FIREBASE_PROJECT_ID: ${PUSH_FIREBASE_PROJECT_ID:-seigan48}
+      PUSH_PRODUCTION_FIREBASE_PROJECT_ID: seigan48
+      FIREBASE_SERVICE_ACCOUNT_FILE: /run/secrets/firebase-admin.json
+      PUSH_DB_PATH: /data/push-production.sqlite
+      PUSH_SNAPSHOT_CACHE_DIR: /data/snapshots
+      PUSH_SNAPSHOT_SOURCE_ENABLED: ${PUSH_SNAPSHOT_SOURCE_ENABLED:-no}
+      PUSH_SNAPSHOT_SYNC_TOKEN: ${PUSH_SNAPSHOT_SYNC_TOKEN:-}
+      PUSH_SNAPSHOT_REFRESH_INTERVAL_MS: ${PUSH_SNAPSHOT_REFRESH_INTERVAL_MS:-21600000}
+      PUSH_DISPATCH_TOKEN: ${PUSH_DISPATCH_TOKEN:-}
+      PUSH_DISPATCH_ENABLED: ${PUSH_DISPATCH_ENABLED:-no}
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY:-}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY:-}
+      VAPID_SUBJECT: ${VAPID_SUBJECT:-mailto:notifications@example.invalid}
+      PUSH_DISPATCH_PAUSED: ${PUSH_DISPATCH_PAUSED:-yes}
+      PUSH_DISPATCH_STATE_FILE: /run/push-control/state
+      PUSH_CRON_ENABLED: ${PUSH_CRON_ENABLED:-no}
+      PUSH_CRON_INTERVAL_MS: ${PUSH_CRON_INTERVAL_MS:-300000}
+      PUSH_ENTITLEMENT_SWEEP_MINUTES: ${PUSH_ENTITLEMENT_SWEEP_MINUTES:-60}
+      PUSH_ENTITLEMENT_TTL_HOURS: ${PUSH_ENTITLEMENT_TTL_HOURS:-3}
+    volumes:
+      - push-production-data:/data
+      - type: bind
+        source: ${FIREBASE_ADMIN_CREDENTIALS_FILE:?set path to the Production Firebase Admin credential file}
+        target: /run/secrets/firebase-admin.json
+        read_only: true
+      - type: bind
+        source: ${PUSH_PRODUCTION_CONTROL_DIRECTORY:?set path to the Production dispatch-control directory}
+        target: /run/push-control
+        read_only: true
+    networks:
+      - push-production
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/health/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 4s
+      start_period: 20s
+      retries: 3
+
+  named-tunnel:
+    image: cloudflare/cloudflared:2026.10.0
+    container_name: seigan48-notify-production-tunnel
+    profiles: ["tunnel"]
+    command: ["tunnel", "--no-autoupdate", "run", "--token-file", "/run/secrets/cloudflare-tunnel-token"]
+    init: true
+    restart: unless-stopped
+    user: "65532:65532"
+    group_add:
+      - "0"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 32
+    mem_limit: 128m
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=8m
+    volumes:
+      - type: bind
+        source: ${PUSH_PRODUCTION_TUNNEL_TOKEN_FILE:?set path to the Production Named Tunnel token file}
+        target: /run/secrets/cloudflare-tunnel-token
+        read_only: true
+    depends_on:
+      push-api:
+        condition: service_started
+    networks:
+      - push-production
+
+volumes:
+  push-production-data:
+    name: seigan48-notify-production-data
+
+networks:
+  push-production:
+    name: seigan48-notify-production
+    driver: bridge

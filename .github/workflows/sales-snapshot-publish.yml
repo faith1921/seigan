@@ -1,0 +1,90 @@
+name: Publish public AKB48 sales snapshot (daily 12:30 + 12:45 Taiwan)
+
+# Two scheduled checks daily: 12:30 / 12:45 Taiwan (JST 13:30 / 13:45).
+# Manual dispatch remains available for owner-authorized corrections.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 4 * * *'
+    - cron: '45 4 * * *'
+    # Covers new rounds opening at 17:00 JST (16:00 Taiwan).
+    - cron: '10 8 * * *'
+    - cron: '25 8 * * *'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: official-sales-snapshot-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # Cron and manual trigger are both restricted to main. No visitor traffic reaches the origin.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-22.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          # Re-run jobs must fetch current main rather than their original trigger SHA.
+          ref: main
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Check publisher schedule and collect public data once
+        id: capture
+        env:
+          GITHUB_SCHEDULE: ${{ github.event.schedule }}
+          SNAPSHOT_OUTPUT: ${{ runner.temp }}/official-sales-snapshot.json
+        run: node scripts/publish-sales-snapshot.mjs
+      - name: Commit the validated snapshot to main (snapshot file only)
+        if: steps.capture.outputs.published == 'true'
+        shell: bash
+        env:
+          SNAPSHOT_OUTPUT: ${{ runner.temp }}/official-sales-snapshot.json
+        run: |
+          set -euo pipefail
+          target='snapshots/akb48-69th.json'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Reapply the captured publication onto fresh main on every retry.
+          # Never rebase large JSON snapshots: they create content conflicts.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout -B main origin/main
+            mkdir -p snapshots
+            if [ -f "$target" ] && ! node -e '
+              const fs = require("node:fs");
+              const current = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+              const incoming = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
+              if (!Number.isFinite(Date.parse(current.fetchedAt)) ||
+                  !Number.isFinite(Date.parse(incoming.fetchedAt)) ||
+                  Date.parse(incoming.fetchedAt) < Date.parse(current.fetchedAt)) process.exit(1);
+            ' "$target" "$SNAPSHOT_OUTPUT"; then
+              echo 'Refusing to overwrite a newer or unparseable published snapshot.' >&2
+              exit 1
+            fi
+            cp "$SNAPSHOT_OUTPUT" "$target"
+            git add -- "$target"
+            # This workflow may write ONLY the snapshot file to main.
+            changed="$(git diff --cached --name-only)"
+            if [ -z "$changed" ]; then echo 'Snapshot unchanged.'; exit 0; fi
+            if [ "$changed" != "$target" ]; then echo "Refusing to commit unexpected paths: $changed" >&2; exit 1; fi
+            git commit -m 'data: scheduled public AKB48 69th snapshot'
+            if git push origin HEAD:refs/heads/main; then exit 0; fi
+          done
+          echo 'Could not push the snapshot; the previous snapshot stays live.' >&2
+          exit 1
+      - name: Raise an alert when publication or the freshness check failed
+        if: failure()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title='Sales snapshot publication failed or is stale'
+          body="Run: ${RUN_URL}. The previously deployed snapshot is still served and marked stale (x-ticketly-stale) once a scheduled slot is missed. Re-run the workflow with workflow_dispatch after fixing the cause."
+          number="$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number' || true)"
+          if [ -n "$number" ]; then gh issue comment "$number" --body "$body"; else gh issue create --title "$title" --body "$body"; fi

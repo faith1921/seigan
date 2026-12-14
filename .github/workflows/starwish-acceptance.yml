@@ -1,0 +1,60 @@
+name: Starwish browser acceptance
+
+on:
+  push:
+    branches:
+      - main
+      - codex/ticketly-pink-dream
+      - firebase-preview-pr58   # validate the combined Firebase + performance Preview on direct branch pushes
+  pull_request:
+    branches:
+      - codex/ticketly-v2
+      - main
+      - firebase-preview-pr58   # stacked PRs on the Firebase preview (#59) get the same regression run
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Select Chromium
+        shell: bash
+        run: |
+          set -euo pipefail
+          CHROME_BIN="$(command -v google-chrome || command -v chromium || command -v chromium-browser || true)"
+          test -n "$CHROME_BIN" || { echo 'Chromium / Chrome missing on runner'; exit 1; }
+          echo "CHROME_BIN=$CHROME_BIN" >> "$GITHUB_ENV"
+          "$CHROME_BIN" --version
+      - name: Check application syntax
+        run: node --check app.js
+      - name: Run Node regression suite
+        run: node --test tests/*.test.cjs
+      - name: Chromium IndexedDB and backup
+        run: node tests/browser-core.cjs
+      - name: Chromium integrated smoke
+        run: node tests/browser-smoke.cjs
+      - name: Chromium UI regression
+        run: node tests/browser-ui.cjs
+      - name: Chromium WithLIVE reconcile, transfers and acquisition stats
+        run: node tests/browser-reconcile.cjs
+      - name: Chromium import x reconcile matrix
+        run: node tests/browser-matrix.cjs
+      - name: Chromium first screen, prepared tabs and public cache
+        run: node tests/browser-startup.cjs
+      - name: Chromium Web Push client, service worker and settings card
+        run: node tests/browser-push.cjs
+      - name: Chromium notification tools (reminders, admin schedules, history)
+        run: node tests/browser-notify-tools.cjs
+      - name: Chromium pull-to-refresh (standalone, touch)
+        run: node tests/browser-pull-refresh.cjs
+      - name: Chromium Web Push behind Cloudflare Access
+        run: node tests/browser-access.cjs
+      - name: Chromium mobile navigation drawer
+        run: node tests/browser-nav.cjs

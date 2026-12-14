@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "appliedQuantity": 17,
+    "wonQuantity": 12,
+    "totalAmount": 14400,
+    "detailCount": 8
+  },
+  "records": [
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "秋山 由奈",
+      "part": 1,
+      "benefit": "色紙サイン",
+      "appliedQuantity": 2,
+      "wonQuantity": 2,
+      "unitPrice": 1200,
+      "amount": 2400,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    },
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "秋山 由奈",
+      "part": 2,
+      "benefit": "私物サイン",
+      "appliedQuantity": 2,
+      "wonQuantity": 2,
+      "unitPrice": 1200,
+      "amount": 2400,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    },
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "秋山 由奈",
+      "part": 3,
+      "benefit": "色紙サイン",
+      "appliedQuantity": 2,
+      "wonQuantity": 2,
+      "unitPrice": 1200,
+      "amount": 2400,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    },
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "秋山 由奈",
+      "part": 5,
+      "benefit": "私物サイン",
+      "appliedQuantity": 2,
+      "wonQuantity": 2,
+      "unitPrice": 1200,
+      "amount": 2400,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    },
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "佐藤 綺星",
+      "part": 1,
+      "benefit": "色紙サイン",
+      "appliedQuantity": 2,
+      "wonQuantity": 0,
+      "unitPrice": 1200,
+      "amount": 0,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    },
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "佐藤 綺星",
+      "part": 5,
+      "benefit": "色紙サイン",
+      "appliedQuantity": 3,
+      "wonQuantity": 1,
+      "unitPrice": 1200,
+      "amount": 1200,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    },
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "八木 愛月",
+      "part": 3,
+      "benefit": "私物サイン",
+      "appliedQuantity": 2,
+      "wonQuantity": 1,
+      "unitPrice": 1200,
+      "amount": 1200,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    },
+    {
+      "eventDateText": "4月11日",
+      "eventDate": null,
+      "venue": "東京ビッグサイト",
+      "memberName": "八木 愛月",
+      "part": 6,
+      "benefit": "私物サイン",
+      "appliedQuantity": 2,
+      "wonQuantity": 2,
+      "unitPrice": 1200,
+      "amount": 2400,
+      "activityType": "unknown",
+      "participationStatus": "unknown"
+    }
+  ]
+}

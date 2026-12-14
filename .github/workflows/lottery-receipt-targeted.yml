@@ -1,0 +1,31 @@
+name: Lottery receipt split targeted acceptance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/services/lottery-planner.mjs'
+      - 'src/ui/lottery-planner.mjs'
+      - 'src/services/lottery-planner-store.mjs'
+      - 'tests/lottery-planner.test.cjs'
+      - '.github/workflows/lottery-receipt-targeted.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  receipt-splits:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Validate source syntax
+        run: |
+          node --check src/services/lottery-planner.mjs
+          node --check src/ui/lottery-planner.mjs
+          node --check src/services/lottery-planner-store.mjs
+      - name: Run lottery receipt and split regressions
+        run: node --test tests/lottery-planner.test.cjs

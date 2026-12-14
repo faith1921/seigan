@@ -1,0 +1,12 @@
+.git
+.serena
+.worktrees
+.wrangler
+.env
+.env.*
+!.env.example
+node_modules
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+firestore-debug.log

@@ -1,0 +1,17 @@
+[Unit]
+Description=AKB48 official sales data limited daily checks (Taiwan time)
+
+[Timer]
+# Reconfirm slots with official announcements before enabling.
+OnCalendar=*-*-* 12:30:00 Asia/Taipei
+OnCalendar=*-*-* 12:45:00 Asia/Taipei
+OnCalendar=*-*-* 16:00:00 Asia/Taipei
+OnCalendar=*-*-* 16:10:00 Asia/Taipei
+OnCalendar=*-*-* 16:25:00 Asia/Taipei
+Persistent=false
+RandomizedDelaySec=0
+AccuracySec=1s
+Unit=seigan48-sales.service
+
+[Install]
+WantedBy=timers.target

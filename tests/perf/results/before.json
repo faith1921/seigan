@@ -1,0 +1,611 @@
+{
+ "500": {
+  "size": 500,
+  "cold": {
+   "readyWall": 264,
+   "fcp": 144,
+   "readyAt": 279.9,
+   "firstScheduleAt": 279.9,
+   "scheduleDays": 80,
+   "changes": 4,
+   "shifts": 0,
+   "shiftCount": 0,
+   "domNodes": 4978,
+   "marks": {},
+   "slotSequence": [
+    "hidden",
+    "login"
+   ],
+   "errors": []
+  },
+  "coldFrames": [
+   {
+    "t": 60,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 206.6,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 279.9,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 299.7,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "warm": {
+   "readyWall": 262,
+   "fcp": 88,
+   "readyAt": 256,
+   "firstScheduleAt": 256,
+   "scheduleDays": 80,
+   "changes": 4,
+   "shifts": 0,
+   "shiftCount": 0,
+   "domNodes": 4978,
+   "slotSequence": [
+    "hidden",
+    "login"
+   ],
+   "errors": []
+  },
+  "warmFrames": [
+   {
+    "t": 48.4,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 193.6,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 256,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 274.1,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "statistics": {
+   "clickSyncMs": 135,
+   "clickToFrameMs": 174,
+   "changesAfterClick": 1,
+   "finalCards": 52,
+   "domNodes": 10825
+  },
+  "lotteryFirst": {
+   "clickSyncMs": 1,
+   "changesAfterClick": 2,
+   "contentAt": 192.0000000000931,
+   "statusSeq": [
+    "正在讀取官方販售資料…",
+    "官方資料更新時間：2026年10月14日 晚上8:00"
+   ]
+  },
+  "salesFirst": {
+   "clickSyncMs": 2,
+   "changesAfterClick": 2,
+   "contentAt": 180.39999999997667,
+   "statusSeq": [
+    "正在讀取官方公開販售資料…",
+    "已取得官方公開資料。販售狀態可能隨時變動，請以官方公告為準。"
+   ]
+  },
+  "lotteryRevisit": {
+   "clickSyncMs": 1,
+   "changesAfterClick": 2,
+   "contentAt": 187.69999999997663,
+   "statusSeq": [
+    "正在讀取官方販售資料…",
+    "官方資料更新時間：2026年10月14日 晚上8:00"
+   ]
+  },
+  "salesRevisit": {
+   "clickSyncMs": 3,
+   "changesAfterClick": 2,
+   "contentAt": 180.29999999995334,
+   "statusSeq": [
+    "正在讀取官方公開販售資料…",
+    "已取得官方公開資料。販售狀態可能隨時變動，請以官方公告為準。"
+   ]
+  }
+ },
+ "2000": {
+  "size": 2000,
+  "cold": {
+   "readyWall": 265,
+   "fcp": 124,
+   "readyAt": 261.2,
+   "firstScheduleAt": 261.2,
+   "scheduleDays": 80,
+   "changes": 4,
+   "shifts": 0,
+   "shiftCount": 0,
+   "domNodes": 978,
+   "marks": {},
+   "slotSequence": [
+    "hidden",
+    "login"
+   ],
+   "errors": []
+  },
+  "coldFrames": [
+   {
+    "t": 60.3,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 170.7,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 261.2,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 272.6,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "warm": {
+   "readyWall": 291,
+   "fcp": 124,
+   "readyAt": 285.5,
+   "firstScheduleAt": 285.5,
+   "scheduleDays": 80,
+   "changes": 4,
+   "shifts": 0,
+   "shiftCount": 0,
+   "domNodes": 978,
+   "slotSequence": [
+    "hidden",
+    "login"
+   ],
+   "errors": []
+  },
+  "warmFrames": [
+   {
+    "t": 65.1,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 186.7,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 285.5,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 307.4,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "statistics": {
+   "clickSyncMs": 325,
+   "clickToFrameMs": 386,
+   "changesAfterClick": 1,
+   "finalCards": 52,
+   "domNodes": 6825
+  },
+  "lotteryFirst": {
+   "clickSyncMs": 1,
+   "changesAfterClick": 2,
+   "contentAt": 194.0000000000233,
+   "statusSeq": [
+    "正在讀取官方販售資料…",
+    "官方資料更新時間：2026年10月14日 晚上8:00"
+   ]
+  },
+  "salesFirst": {
+   "clickSyncMs": 4,
+   "changesAfterClick": 2,
+   "contentAt": 180.69999999997674,
+   "statusSeq": [
+    "正在讀取官方公開販售資料…",
+    "已取得官方公開資料。販售狀態可能隨時變動，請以官方公告為準。"
+   ]
+  },
+  "lotteryRevisit": {
+   "clickSyncMs": 1,
+   "changesAfterClick": 2,
+   "contentAt": 176.20000000009304,
+   "statusSeq": [
+    "正在讀取官方販售資料…",
+    "官方資料更新時間：2026年10月14日 晚上8:00"
+   ]
+  },
+  "salesRevisit": {
+   "clickSyncMs": 2,
+   "changesAfterClick": 2,
+   "contentAt": 191.60000000006994,
+   "statusSeq": [
+    "正在讀取官方公開販售資料…",
+    "已取得官方公開資料。販售狀態可能隨時變動，請以官方公告為準。"
+   ]
+  }
+ },
+ "5000": {
+  "size": 5000,
+  "cold": {
+   "readyWall": 546,
+   "fcp": 148,
+   "readyAt": 536.4,
+   "firstScheduleAt": 536.4,
+   "scheduleDays": 80,
+   "changes": 4,
+   "shifts": 0,
+   "shiftCount": 0,
+   "domNodes": 978,
+   "marks": {},
+   "slotSequence": [
+    "hidden",
+    "login"
+   ],
+   "errors": []
+  },
+  "coldFrames": [
+   {
+    "t": 84.3,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 246.2,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 536.4,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 562.4,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "warm": {
+   "readyWall": 550,
+   "fcp": 96,
+   "readyAt": 539.5,
+   "firstScheduleAt": 539.5,
+   "scheduleDays": 80,
+   "changes": 4,
+   "shifts": 0,
+   "shiftCount": 0,
+   "domNodes": 978,
+   "slotSequence": [
+    "hidden",
+    "login"
+   ],
+   "errors": []
+  },
+  "warmFrames": [
+   {
+    "t": 57,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": ""
+    }
+   },
+   {
+    "t": 226.1,
+    "sig": {
+     "ready": "",
+     "scheduleCards": -1,
+     "scheduleSummary": false,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 539.5,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "hidden",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   },
+   {
+    "t": 569.3,
+    "sig": {
+     "ready": "true",
+     "scheduleCards": 80,
+     "scheduleSummary": true,
+     "slot": "login",
+     "statsCards": -1,
+     "salesRows": -1,
+     "salesStatus": "",
+     "lotteryDays": -1,
+     "lotteryStatus": "",
+     "tab": "schedule"
+    }
+   }
+  ],
+  "statistics": {
+   "clickSyncMs": 630,
+   "clickToFrameMs": 696,
+   "changesAfterClick": 1,
+   "finalCards": 52,
+   "domNodes": 6825
+  },
+  "lotteryFirst": {
+   "clickSyncMs": 1,
+   "changesAfterClick": 2,
+   "contentAt": 194.29999999997676,
+   "statusSeq": [
+    "正在讀取官方販售資料…",
+    "官方資料更新時間：2026年10月14日 晚上8:00"
+   ]
+  },
+  "salesFirst": {
+   "clickSyncMs": 5,
+   "changesAfterClick": 2,
+   "contentAt": 192.79999999993015,
+   "statusSeq": [
+    "正在讀取官方公開販售資料…",
+    "已取得官方公開資料。販售狀態可能隨時變動，請以官方公告為準。"
+   ]
+  },
+  "lotteryRevisit": {
+   "clickSyncMs": 1,
+   "changesAfterClick": 2,
+   "contentAt": 186.90000000002328,
+   "statusSeq": [
+    "正在讀取官方販售資料…",
+    "官方資料更新時間：2026年10月14日 晚上8:00"
+   ]
+  },
+  "salesRevisit": {
+   "clickSyncMs": 3,
+   "changesAfterClick": 2,
+   "contentAt": 186.89999999993006,
+   "statusSeq": [
+    "正在讀取官方公開販售資料…",
+    "已取得官方公開資料。販售狀態可能隨時變動，請以官方公告為準。"
+   ]
+  }
+ }
+}

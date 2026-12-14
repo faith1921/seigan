@@ -1,0 +1,15 @@
+[Unit]
+Description=seigan48 official sales failure alert for %i
+
+[Service]
+Type=oneshot
+User=seigan-sales
+Group=seigan-sales
+WorkingDirectory=/opt/seigan48-sales
+EnvironmentFile=-/etc/seigan48-sales/alert.env
+ExecStart=/usr/bin/node /opt/seigan48-sales/scripts/sales-watchdog.mjs --unit-failed %i
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+TimeoutStartSec=20

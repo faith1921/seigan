@@ -1,0 +1,1086 @@
+[
+  {
+    "eventDate": "2026-08-16",
+    "memberName": "山内瑞葵",
+    "part": 5,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-16",
+    "memberName": "長友彩海",
+    "part": 5,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-16",
+    "memberName": "佐藤綺星",
+    "part": 5,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-16",
+    "memberName": "長友彩海",
+    "part": 3,
+    "quantity": 7,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-16",
+    "memberName": "佐藤綺星",
+    "part": 3,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-16",
+    "memberName": "秋山由奈",
+    "part": 3,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-15",
+    "memberName": "千葉恵里",
+    "part": 5,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-15",
+    "memberName": "長友彩海",
+    "part": 5,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-15",
+    "memberName": "佐藤綺星",
+    "part": 5,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-15",
+    "memberName": "長友彩海",
+    "part": 3,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-15",
+    "memberName": "佐藤綺星",
+    "part": 3,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-08-15",
+    "memberName": "秋山由奈",
+    "part": 3,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-20",
+    "memberName": "千葉恵里",
+    "part": 3,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-20",
+    "memberName": "長友彩海",
+    "part": 3,
+    "quantity": 7,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-20",
+    "memberName": "佐藤綺星",
+    "part": 3,
+    "quantity": 6,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-19",
+    "memberName": "長友彩海",
+    "part": 7,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-19",
+    "memberName": "長友彩海",
+    "part": 6,
+    "quantity": 9,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-19",
+    "memberName": "渡邉葵心",
+    "part": 4,
+    "quantity": 7,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-19",
+    "memberName": "千葉恵里",
+    "part": 3,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-07-19",
+    "memberName": "長友彩海",
+    "part": 3,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-08",
+    "memberName": "佐藤綺星",
+    "part": 6,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-08",
+    "memberName": "長友彩海",
+    "part": 5,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-08",
+    "memberName": "伊藤百花",
+    "part": 5,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインB",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-08",
+    "memberName": "佐藤綺星",
+    "part": 4,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインB",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-08",
+    "memberName": "秋山由奈",
+    "part": 4,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-07",
+    "memberName": "佐藤綺星",
+    "part": 6,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-07",
+    "memberName": "小栗有以",
+    "part": 5,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 1
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 1
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-07",
+    "memberName": "長友彩海",
+    "part": 5,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-07",
+    "memberName": "佐藤綺星",
+    "part": 4,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインB",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-03-07",
+    "memberName": "山﨑空",
+    "part": 4,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-15",
+    "memberName": "佐藤綺星",
+    "part": 3,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-15",
+    "memberName": "山﨑空",
+    "part": 3,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "佐藤綺星",
+    "part": 6,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインB",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "伊藤百花",
+    "part": 6,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "山内瑞葵",
+    "part": 5,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "小栗有以",
+    "part": 5,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "長友彩海",
+    "part": 4,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": null
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "佐藤綺星",
+    "part": 4,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "佐藤綺星",
+    "part": 3,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 2
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "秋山由奈",
+    "part": 3,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 4
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "山﨑空",
+    "part": 2,
+    "quantity": 3,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインB",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 3
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2026-02-14",
+    "memberName": "秋山由奈",
+    "part": 2,
+    "quantity": 5,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": [
+      {
+        "type": "サインA",
+        "quantity": 0
+      },
+      {
+        "type": "抽選済（お話し会）",
+        "quantity": 5
+      },
+      {
+        "type": "未抽選（お話し会）",
+        "quantity": 0
+      },
+      {
+        "type": "推し増し",
+        "quantity": 0
+      }
+    ]
+  },
+  {
+    "eventDate": "2020-09-20",
+    "memberName": "小栗有以",
+    "part": 4,
+    "quantity": 1,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "unknown",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2020-09-19",
+    "memberName": "運上弘菜",
+    "part": 8,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "unknown",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2020-09-19",
+    "memberName": "地頭江音々",
+    "part": 6,
+    "quantity": 1,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "unknown",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2020-09-19",
+    "memberName": "馬嘉伶",
+    "part": 6,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2020-09-13",
+    "memberName": "松岡菜摘",
+    "part": 8,
+    "quantity": 2,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2020-09-13",
+    "memberName": "豊永阿紀",
+    "part": 7,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  },
+  {
+    "eventDate": "2020-09-13",
+    "memberName": "松岡菜摘",
+    "part": 7,
+    "quantity": 4,
+    "format": "online",
+    "activityType": "talk",
+    "participationStatus": "attended",
+    "ticketComposition": []
+  }
+]

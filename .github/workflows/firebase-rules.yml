@@ -1,0 +1,48 @@
+name: Firebase rules (emulator)
+
+# Emulator-only evidence. A green run here is "Emulator PASS", never a real Firebase Preview verification.
+on:
+  push:
+    branches: ['firebase-preview', 'firebase-preview-pr58', 'feat/firebase-**']
+    paths: ['firestore.rules', 'firestore.indexes.json', 'firebase.json', 'tests/rules/**', 'tests/fake-idb.mjs', 'src/cloud/**', 'vendor/**', 'tools/build-vendor.mjs', 'src/storage/**', 'package-lock.json', '.github/workflows/firebase-rules.yml']
+  pull_request:
+    paths: ['firestore.rules', 'firestore.indexes.json', 'firebase.json', 'tests/rules/**', 'tests/fake-idb.mjs', 'src/cloud/**', 'vendor/**', 'tools/build-vendor.mjs', 'src/storage/**', 'package-lock.json', '.github/workflows/firebase-rules.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rules:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Install pinned Firebase tooling (lockfile, no install scripts)
+        run: npm ci --ignore-scripts
+      - name: Vendor bundle is reproducible from the lockfile
+        run: node tools/build-vendor.mjs --check
+      - name: Firestore rules tests on the emulator
+        env:
+          JAVA_HOME: /usr/lib/jvm/temurin-21-jdk-amd64
+        run: |
+          [ -d "$JAVA_HOME" ] || JAVA_HOME="${JAVA_HOME_21_X64:?JDK 21 not found}"
+          export JAVA_HOME PATH="$JAVA_HOME/bin:$PATH"
+          java -version
+          set +e
+          npx firebase emulators:exec --only firestore --project demo-seigan48 "node --test --test-concurrency=1 tests/rules/*.test.mjs" 2>&1 | tee rules.log
+          code=${PIPESTATUS[0]}
+          # Surface the log tail as a check annotation so the result is readable without downloading logs.
+          msg=$(sed 's/\x1b\[[0-9;]*m//g' rules.log | tail -n 60 | awk '{printf "%s%%0A", $0}')
+          if [ "$code" -ne 0 ]; then echo "::error title=rules tests failed::${msg}"; else echo "::notice title=rules tests passed::${msg}"; fi
+          exit "$code"
+      - name: Owner claims tool on the Auth emulator
+        env:
+          JAVA_HOME: /usr/lib/jvm/temurin-21-jdk-amd64
+        run: |
+          [ -d "$JAVA_HOME" ] || JAVA_HOME="${JAVA_HOME_21_X64:?JDK 21 not found}"
+          export JAVA_HOME PATH="$JAVA_HOME/bin:$PATH"
+          npx firebase emulators:exec --only auth --project demo-seigan48 "node --test --test-concurrency=1 tests/auth-emulator/*.test.mjs"

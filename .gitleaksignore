@@ -1,0 +1,2 @@
+# RFC 8291 Appendix A public test vector; intentionally non-secret fixture.
+tests/push-webpush.test.cjs:generic-api-key:15

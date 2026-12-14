@@ -1,0 +1,18 @@
+[Unit]
+Description=Check public KV sales health and freshness
+After=network-online.target
+Wants=network-online.target
+# Watchdog already emits a single alert from sales-watchdog.mjs on failure.
+
+[Service]
+Type=oneshot
+User=seigan-sales
+Group=seigan-sales
+WorkingDirectory=/opt/seigan48-sales
+EnvironmentFile=-/etc/seigan48-sales/alert.env
+ExecStart=/usr/bin/node /opt/seigan48-sales/scripts/sales-watchdog.mjs
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+TimeoutStartSec=20

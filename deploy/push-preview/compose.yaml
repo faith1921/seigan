@@ -1,0 +1,77 @@
+name: seigan48-notify-preview
+
+services:
+  push-api:
+    build:
+      context: ../..
+      dockerfile: deploy/push-preview/Dockerfile
+    image: seigan48-notify-preview-api:local
+    container_name: seigan48-notify-preview-api
+    init: true
+    restart: unless-stopped
+    user: node
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 64
+    cpus: 0.50
+    mem_limit: 256m
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=16m
+    environment:
+      PUSH_ENV: preview
+      PUSH_PREVIEW_ORIGIN: ${PUSH_PREVIEW_ORIGIN:-}
+      PUSH_FIREBASE_PROJECT_ID: ${PUSH_FIREBASE_PROJECT_ID:-}
+      PUSH_PRODUCTION_FIREBASE_PROJECT_ID: ${PUSH_PRODUCTION_FIREBASE_PROJECT_ID:-seigan48}
+      PUSH_DISPATCH_TOKEN: ${PUSH_DISPATCH_TOKEN:-}
+      PUSH_DISPATCH_ENABLED: ${PUSH_DISPATCH_ENABLED:-no}
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY:-}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY:-}
+      VAPID_SUBJECT: ${VAPID_SUBJECT:-mailto:preview@example.invalid}
+      PUSH_DISPATCH_PAUSED: ${PUSH_DISPATCH_PAUSED:-yes}
+      PUSH_CRON_ENABLED: ${PUSH_CRON_ENABLED:-no}
+      PUSH_PREVIEW_ISOLATION_VERIFIED: ${PUSH_PREVIEW_ISOLATION_VERIFIED:-no}
+      PUSH_CRON_INTERVAL_MS: ${PUSH_CRON_INTERVAL_MS:-300000}
+    volumes:
+      - push-preview-data:/data
+    networks:
+      - push-preview
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/health/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 4s
+      start_period: 20s
+      retries: 3
+
+  quick-tunnel:
+    image: cloudflare/cloudflared:2026.10.0
+    container_name: seigan48-notify-preview-tunnel
+    profiles: ["tunnel"]
+    command: ["tunnel", "--no-autoupdate", "--url", "http://push-api:8787"]
+    init: true
+    restart: unless-stopped
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 32
+    mem_limit: 128m
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=8m
+    depends_on:
+      push-api:
+        condition: service_started
+    networks:
+      - push-preview
+
+volumes:
+  push-preview-data:
+    name: seigan48-notify-preview-data
+
+networks:
+  push-preview:
+    name: seigan48-notify-preview
+    driver: bridge

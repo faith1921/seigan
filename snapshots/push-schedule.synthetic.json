@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "_note": "SYNTHETIC test data (year 2030, not real). Only the Preview dispatch endpoint in mode=synthetic reads this file. URLs are shaped like official notices but do not exist.",
+  "rounds": [
+    {
+      "roundId": "synthetic:round:a",
+      "label": "合成測試輪次 A",
+      "startAt": "2030-01-10T10:00:00+09:00",
+      "endAt": "2030-01-17T13:00:00+09:00",
+      "status": "open",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/900000001",
+      "confirmedAt": "2030-01-05T09:00:00+09:00"
+    },
+    {
+      "roundId": "synthetic:round:cancelled",
+      "label": "合成測試輪次（已取消）",
+      "startAt": "2030-02-10T10:00:00+09:00",
+      "endAt": "2030-02-17T13:00:00+09:00",
+      "status": "cancelled",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/900000002",
+      "confirmedAt": "2030-02-01T09:00:00+09:00"
+    }
+  ],
+  "announcements": [
+    {
+      "kind": "withlive-claim",
+      "title": "【合成資料】WithLIVE 領券方式公告",
+      "url": "https://www.akb48.co.jp/news/detailpage/900000003",
+      "publishedAt": "2030-01-20T12:00:00+09:00",
+      "confirmedAt": "2030-01-20T12:30:00+09:00"
+    }
+  ],
+  "claimPlaceTypes": []
+}

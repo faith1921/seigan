@@ -1,0 +1,11 @@
+[Unit]
+Description=Hourly public KV sales freshness monitor
+
+[Timer]
+OnCalendar=hourly
+RandomizedDelaySec=0
+Persistent=false
+Unit=seigan48-sales-watch.service
+
+[Install]
+WantedBy=timers.target

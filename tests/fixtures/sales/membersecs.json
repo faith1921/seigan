@@ -1,0 +1,6 @@
+[
+  { "id": 9001, "member_id": 101, "place_id": 501, "section": 1, "privilege": "通常", "soldout_flg": 0, "remaining_few": 0 },
+  { "id": 9002, "member_id": 102, "place_id": 501, "section": 2, "privilege": "通常", "soldout_flg": "0", "remaining_few": "1" },
+  { "id": 9003, "member_id": 101, "place_id": 502, "section": 1, "privilege": "通常", "soldout_flg": true, "remaining_few": false },
+  { "id": 9004, "member_id": 102, "place_id": 502, "section": 1, "privilege": "通常" }
+]

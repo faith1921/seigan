@@ -1,0 +1,19 @@
+[
+  {
+    "place_id": 501,
+    "date": "2026-12-26",
+    "place": "線上お話し會",
+    "sections": [
+      { "section": 1, "section_name": "第1部", "reception_time": "09:30", "start_time": "10:00", "end_time": "11:00" },
+      { "section": 2, "section_name": "第2部", "reception_time": "11:30", "start_time": "12:00", "end_time": "13:00" }
+    ]
+  },
+  {
+    "place_id": 502,
+    "date": "2026-12-27",
+    "place": "幕張メッセ",
+    "sections": [
+      { "section": 1, "section_name": "第1部", "reception_time": "09:00", "start_time": "10:00", "end_time": "11:00" }
+    ]
+  }
+]

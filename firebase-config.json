@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "_comment": "Public Firebase web-app config for the production project seigan48 (apiKey is a public identifier, not a secret).",
+  "firebase": {
+    "apiKey": "AIzaSyDujhBndXiBstz7GTg5tVFAyiAI84_t_ig",
+    "authDomain": "seigan48.firebaseapp.com",
+    "projectId": "seigan48",
+    "appId": "1:578053079053:web:907d85c5c25ccfb659d544"
+  }
+}

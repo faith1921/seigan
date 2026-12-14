@@ -1,0 +1,17 @@
+# User data / ticket exports
+*.xlsx
+*.xls
+*.csv
+*.eml
+*.mbox
+*.zip
+
+# Local caches
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
+firestore-debug.log
+firebase-debug.log

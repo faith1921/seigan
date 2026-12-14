@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "sourceConfirmedAt": "2026-10-15T12:28:00+08:00",
+  "validUntil": "2026-10-16T12:28:00+08:00",
+  "_note": "Human-verified official lottery rounds and WithLIVE claim notices. A maintainer must compare the complete active schedule and announcements with their official source, then update sourceConfirmedAt and validUntil (at most 24 hours later) in the same reviewed change. Event occurrence/publishedAt times remain separate and do not expire the confirmation early. Expired/missing confirmation disables curated announcements and claim notices; fresh official sales data continues to support independent lottery/payment notices. Unknown event times remain null and never produce a notification.",
+  "rounds": [
+    {
+      "roundId": "akb48-69th:round:1-5",
+      "label": "AKB48 69th 第1販売 第5次",
+      "startAt": null,
+      "endAt": "2026-10-15T13:00:00+09:00",
+      "status": "closed",
+      "sourceUrl": "https://www.akb48.co.jp/news/detailpage/486379501",
+      "confirmedAt": "2026-10-15T12:28:00+08:00"
+    }
+  ],
+  "announcements": [],
+  "claimPlaceTypes": []
+}

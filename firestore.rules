@@ -1,0 +1,86 @@
+rules_version = '2';
+
+// seigan48 — default deny. The only readable/writable data is users/{uid}/records/* and users/{uid}/meta/security,
+// and only for the signed-in owner whose ID token was not issued before the user's "sign out everywhere" mark.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function owns(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // "Sign out everywhere": security.revokedBefore (epoch seconds) is compared with the token's auth_time claim.
+    // get() fails (=> deny) when the document is missing, so the client must create it on first login.
+    function live(uid) {
+      return request.auth.token.auth_time >=
+        get(/databases/$(database)/documents/users/$(uid)/meta/security).data.revokedBefore;
+    }
+
+    // A transfer entry must travel in the same batch/transaction as a rev bump of the lock document for its
+    // source (field `src`; the source can be an original lot, a derived transfer row or a WithLIVE adjustment,
+    // so the lock is its own document: records/locks:<src>). Two devices that both try to spend the same
+    // source collide on the lock's rev and the server rejects the loser, whatever the client computed.
+    function touchesSource(uid, d) {
+      let lock = /databases/$(database)/documents/users/$(uid)/records/$('locks:' + d.src);
+      return getAfter(lock).data.rev > (exists(lock) ? get(lock).data.rev : 0);
+    }
+
+    function validSrc(uid, d) {
+      return d.ns == 'transfers' && d.del == true
+        ? !d.keys().hasAny(['src'])   // a tombstone spends nothing, so it needs no lock
+        : d.ns == 'transfers'
+        ? (d.keys().hasAll(['src']) && d.src is string && d.src.size() > 0 && d.src.size() <= 300 && touchesSource(uid, d))
+        : !d.keys().hasAny(['src']);
+    }
+
+    function validRecord(uid, id) {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['ns', 'e', 'j', 'rev', 'del', 'ua', 'v', 'src'])
+        && d.keys().hasAll(['ns', 'e', 'j', 'rev', 'del', 'ua', 'v'])
+        && d.ns is string
+        && d.ns in ['applications', 'deletedRecords', 'events', 'importBatches', 'members', 'participation',
+                    'sourceLinks', 'ticketLots', 'locks', 'transfers', 'wlAdjustments', 'wlSnapshots', 'lotteryDrafts', 'lotteryReceipts']
+        && d.e is string && d.e.size() > 0 && d.e.size() <= 300
+        && id == d.ns + ':' + d.e
+        && d.j is string && d.j.size() <= 200000
+        && d.rev is int && d.rev >= 1 && d.rev <= 1000000000
+        && d.del is bool
+        && d.ua == request.time
+        && d.v == 1
+        && validSrc(uid, d);
+    }
+
+    // A write must move the record forward (higher rev) or be an exact idempotent replay of what is stored.
+    // This is what stops a stale device from resurrecting a deleted record or overwriting a newer edit.
+    function advances() {
+      let d = request.resource.data;
+      let old = resource.data;
+      return d.rev > old.rev
+        || (d.rev == old.rev && d.j == old.j && d.del == old.del);
+    }
+
+    match /users/{uid}/records/{id} {
+      allow read: if owns(uid) && live(uid);
+      allow create: if owns(uid) && live(uid) && validRecord(uid, id);
+      allow update: if owns(uid) && live(uid) && validRecord(uid, id) && advances();
+      allow delete: if false; // deletion is a tombstone (del: true) so that no device can resurrect a record
+    }
+
+    match /users/{uid}/meta/security {
+      allow read: if owns(uid);
+      allow create: if owns(uid)
+        && request.resource.data.keys().hasOnly(['revokedBefore', 'v'])
+        && request.resource.data.revokedBefore == 0
+        && request.resource.data.v == 1;
+      // Only a freshly authenticated session may revoke, and only up to its own auth_time, never backwards.
+      allow update: if owns(uid)
+        && request.resource.data.keys().hasOnly(['revokedBefore', 'v'])
+        && request.resource.data.v == 1
+        && request.resource.data.revokedBefore is int
+        && request.resource.data.revokedBefore >= resource.data.revokedBefore
+        && request.resource.data.revokedBefore <= request.auth.token.auth_time
+        && request.time.toMillis() - request.auth.token.auth_time * 1000 <= 600000;
+      allow delete: if false;
+    }
+  }
+}

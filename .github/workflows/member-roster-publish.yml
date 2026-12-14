@@ -1,0 +1,76 @@
+name: Publish daily AKB48 member roster
+
+# Independently scheduled; the owner-paused sales workflow stays manual-only.
+on:
+  schedule:
+    - cron: '17 3 * * *' # 11:17 Taiwan; 12:17 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-shared-member-roster
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Fetch and validate once per Japan-local day
+        id: collect
+        env:
+          ROSTER_OUTPUT: ${{ runner.temp }}/daily-member-roster.json
+        run: node scripts/publish-member-roster.mjs
+      - name: Publish ONLY the validated member roster
+        if: steps.collect.outputs.published == 'true'
+        shell: bash
+        env:
+          ROSTER_OUTPUT: ${{ runner.temp }}/daily-member-roster.json
+        run: |
+          set -euo pipefail
+          target='snapshots/member-roster.json'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout -B main origin/main
+            node --input-type=module -e '
+              import fs from "node:fs";
+              const current=JSON.parse(fs.readFileSync(process.argv[1],"utf8"));
+              const incoming=JSON.parse(fs.readFileSync(process.argv[2],"utf8"));
+              if (!Number.isFinite(Date.parse(current.fetchedAt)) ||
+                  !Number.isFinite(Date.parse(incoming.fetchedAt)) ||
+                  Date.parse(incoming.fetchedAt) <= Date.parse(current.fetchedAt))
+                process.exit(1);
+            ' "$target" "$ROSTER_OUTPUT" || { echo 'Refusing to overwrite newer roster' >&2; exit 1; }
+            cp "$ROSTER_OUTPUT" "$target"
+            git add -- "$target"
+            changed="$(git diff --cached --name-only)"
+            if [ -z "$changed" ]; then exit 0; fi
+            if [ "$changed" != "$target" ]; then echo "Unexpected changed files: $changed" >&2; exit 1; fi
+            git commit -m 'data: daily validated AKB48 member roster'
+            if git push origin HEAD:refs/heads/main; then exit 0; fi
+          done
+          echo 'Roster publication failed; old good roster retained' >&2
+          exit 1
+      - name: Alert on publication failure
+        if: failure()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title='Daily AKB48 member roster publication failed'
+          body="Run: $RUN_URL. Previous valid member roster remains live; do not unpause sales scans."
+          number="$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number' || true)"
+          if [ -n "$number" ]; then gh issue comment "$number" --body "$body"; else gh issue create --title "$title" --body "$body"; fi

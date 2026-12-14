@@ -1,0 +1,15 @@
+{
+  "name": "seigan-akb48",
+  "private": true,
+  "description": "Seigan (星願) AKB48 ticket manager. The site is served as static files; npm only pins and bundles the official Firebase Web SDK and runs the Firebase Emulator tests.",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "5.0.0",
+    "esbuild": "0.28.2",
+    "firebase": "12.19.0",
+    "firebase-admin": "14.4.0",
+    "firebase-tools": "15.32.1"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1671,
+    "no": "第1販売 第5次",
+    "entry_start_date": "2026-10-12 17:00:00",
+    "entry_end_date": "2026-10-15 13:00:00",
+    "payment_start_date": "2026-10-16 17:00:00",
+    "payment_end_date": "2026-10-18 21:00:00",
+    "lot_start_date": "2026-10-15 15:00:00",
+    "entry_cnt": 5,
+    "entry_max": 15,
+    "same_entry_max": 1
+  }
+]
